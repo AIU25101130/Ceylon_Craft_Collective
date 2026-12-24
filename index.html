@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ceylon Craft Collective - Social Business</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <div class="logo">Ceylon Craft</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#products">Products</a>
+      <a href="#cart">Cart (<span id="cart-count">0</span>)</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- 1. Home Section -->
+  <section id="home" class="hero">
+    <h1>Shop Handmade, Help a Community</h1>
+    <p>Eco-friendly crafts made by local artisans. Every purchase supports Zero Poverty.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </section>
+
+  <!-- 2. About Us Section (Part A info) -->
+<section id="about" class="section">
+  <h2>About Us & Social Impact</h2>
+
+  <p>
+    <strong>Ceylon Craft Collective</strong> is a social business e-commerce store that sells
+    affordable handmade woven bags, recycled paper notebooks, and natural bamboo pens. Every item
+    is crafted by local rural artisans who rely on traditional skills to support their families.
+  </p>
+
+  <div class="about-grid">
+    <div class="about-card">
+      <h3>Who We Serve</h3>
+      <p>
+        Our target customers are university students, teachers and eco-conscious shoppers in
+        Malaysia who want practical everyday items that also make a positive difference.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>Our Social Business Concept</h3>
+      <p>
+        Built on the <strong>Zero Poverty</strong> mission, we give low-income families and rural
+        artisans a direct online platform to reach buyers without middlemen taking most of the profit.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>Our Social Impact</h3>
+      <p>
+        <strong>70% of every sale</strong> goes directly to the makers for fair, steady income.
+        At the same time, using recycled paper and natural materials helps reduce plastic waste.
+      </p>
+    </div>
+  </div>
+</section>
+
+  <!-- 3. Products Section & Product Details -->
+  <section id="products" class="section">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="images/bag.jpg" alt="Handwoven Tote Bag">
+        <h3>Handwoven Tote Bag</h3>
+        <p>Strong, reusable cotton bag.</p>
+        <p class="price">RM 25.00</p>
+        <button onclick="addToCart('Handwoven Tote Bag', 25)">Add to Cart</button>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="images/notebook.jpg" alt="Recycled Paper Notebook">
+        <h3>Recycled Paper Notebook</h3>
+        <p>A5 notebook made from 100% recycled paper.</p>
+        <p class="price">RM 12.00</p>
+        <button onclick="addToCart('Recycled Paper Notebook', 12)">Add to Cart</button>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="images/pen.jpg" alt="Bamboo Eco Pen">
+        <h3>Bamboo Eco Pen</h3>
+        <p>Smooth black ink pen with a natural bamboo body.</p>
+        <p class="price">RM 5.00</p>
+        <button onclick="addToCart('Bamboo Eco Pen', 5)">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. Shopping Cart & Checkout Form -->
+  <section id="cart" class="section cart-box">
+    <h2>Your Shopping Cart</h2>
+    <div id="cart-items">
+      <p>Your cart is empty.</p>
+    </div>
+    <h3>Total: RM <span id="cart-total">0.00</span></h3>
+
+    <!-- Checkout Form -->
+    <form id="checkout-form">
+      <h3>Checkout Details</h3>
+      <input type="text" id="cust-name" placeholder="Full Name" required>
+      <input type="email" id="cust-email" placeholder="Email Address" required>
+      <input type="text" id="cust-address" placeholder="Delivery Address" required>
+      <button type="submit" class="btn">Place Order</button>
+    </form>
+    <p id="order-message"></p>
+  </section>
+
+  <!-- 5. Contact Section -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Email: ceyloncraft@gmail.com | Phone: 0166819427</p>
+    <p>Location: AIU, Alor Setar, Kedah, Malaysia</p>
+
+    <form id="contact-form">
+      <input type="text" id="contact-name" placeholder="Your Name" required>
+      <input type="email" id="contact-email" placeholder="Your Email" required>
+      <textarea id="contact-msg" rows="4" placeholder="Write your message..." required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="contact-message"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Ceylon Craft Collective </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
